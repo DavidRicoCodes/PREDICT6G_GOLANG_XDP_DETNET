@@ -1,0 +1,44 @@
+{
+  "data": {
+    "10": {
+      "action": "encapsulate",
+      "L2": {
+        "src_mac": "70f8e7d02467",
+        "dst_mac": "b44506aee3ac",
+        "flow_id": 11,
+        "pcp": 0,
+        "vlan": "false"
+      },
+      "L3": {
+        "src_ip": "10.0.1.2",
+        "dst_ip": "10.0.1.5"
+      },
+      "L4": {
+        "src_port": 5000,
+        "dst_port": 10000
+      }
+    },
+    "20": {
+      "action": "encapsulate",
+      "L2": {
+        "src_mac": "70f8e7d02467",
+        "dst_mac": "b44506aee3ac",
+        "flow_id": 21,
+        "pcp": 3,
+        "vlan": "false"
+      },
+      "L3": {
+        "src_ip": "10.0.1.2",
+        "dst_ip": "10.0.1.5"
+      },
+      "L4": {
+        "src_port": 5001,
+        "dst_port": 10001
+      }
+    }
+  },
+  "flows": {
+    "10": "10",
+    "20": "20"
+  }
+}
